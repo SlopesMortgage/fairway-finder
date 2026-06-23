@@ -1,27 +1,368 @@
+/* ============================================================
+   Fairway Finder — globals.css
+   Brand: Masters Green + Augusta Gold + Cream
+   Fonts: Bebas Neue (display) + Inter (UI/body)
+   ============================================================ */
+
+/* Fonts are loaded via next/font/google in app/layout.tsx, which sets
+   --font-display (Bebas Neue) and --font-ui (Inter) on <html>.
+   Do NOT add an @import here; that double-loads the fonts and defeats
+   next/font's self-hosting and layout-shift handling. The :root values
+   below are plain fallbacks that next/font overrides at runtime. */
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/* ── BRAND TOKENS ── */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Greens */
+  --color-deep-green:    #0F2D1A;
+  --color-brand-green:   #1B4D2E;
+  --color-mid-green:     #236038;
+  --color-pale-green:    #E8F0E5;
+
+  /* Golds */
+  --color-gold:          #CBA135;
+  --color-gold-light:    #E3C46A;
+  --color-gold-dark:     #A07820;
+
+  /* Neutrals */
+  --color-cream:         #F7F3E8;
+  --color-white:         #FFFFFF;
+  --color-slate:         #2C3E32;
+  --color-slate-light:   #4A5E50;
+  --color-gray-100:      #F2F4F3;
+  --color-gray-200:      #E4E8E6;
+  --color-gray-400:      #9EAD9E;
+  --color-gray-600:      #5C6B5E;
+
+  /* Semantic */
+  --color-bg:            var(--color-cream);
+  --color-surface:       var(--color-white);
+  --color-border:        rgba(27, 77, 46, 0.12);
+  --color-border-strong: rgba(27, 77, 46, 0.25);
+  --color-text-primary:  var(--color-deep-green);
+  --color-text-body:     var(--color-slate);
+  --color-text-muted:    var(--color-slate-light);
+
+  /* Availability badge colors */
+  --color-available-bg:  rgba(27, 77, 46, 0.10);
+  --color-available-text: var(--color-brand-green);
+  --color-limited-bg:    rgba(203, 161, 53, 0.14);
+  --color-limited-text:  var(--color-gold-dark);
+  --color-full-bg:       rgba(44, 62, 50, 0.07);
+  --color-full-text:     var(--color-slate-light);
+
+  /* Typography */
+  --font-display:        'Bebas Neue', sans-serif;
+  --font-ui:             'Inter', sans-serif;
+
+  /* Spacing scale (matches Tailwind, defined here for reference) */
+  --space-xs:   4px;
+  --space-sm:   8px;
+  --space-md:   16px;
+  --space-lg:   24px;
+  --space-xl:   40px;
+  --space-2xl:  80px;
+
+  /* Radii */
+  --radius-sm:  6px;
+  --radius-md:  10px;
+  --radius-lg:  14px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 1px 3px rgba(15, 45, 26, 0.08), 0 1px 2px rgba(15, 45, 26, 0.04);
+  --shadow-card-hover: 0 4px 12px rgba(15, 45, 26, 0.12), 0 2px 4px rgba(15, 45, 26, 0.06);
+  --shadow-drawer: 0 -4px 24px rgba(15, 45, 26, 0.15);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ── BASE RESETS ── */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text-body);
+  font-family: var(--font-ui);
+  line-height: 1.6;
 }
 
+/* ── TYPOGRAPHY UTILITIES ── */
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+}
+
+.text-display-xl {
+  font-family: var(--font-display);
+  font-size: 72px;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: var(--color-deep-green);
+}
+
+.text-display-lg {
+  font-family: var(--font-display);
+  font-size: 52px;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  color: var(--color-deep-green);
+}
+
+.text-display-md {
+  font-family: var(--font-display);
+  font-size: 38px;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  color: var(--color-deep-green);
+}
+
+.text-display-sm {
+  font-family: var(--font-display);
+  font-size: 24px;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: var(--color-deep-green);
+}
+
+/* Tee time display on cards */
+.text-tee-time {
+  font-family: var(--font-display);
+  font-size: 38px;
+  letter-spacing: 0.03em;
+  line-height: 1;
+  color: var(--color-deep-green);
+}
+
+.text-eyebrow {
+  font-family: var(--font-ui);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-gold-dark);
+}
+
+/* ── COMPONENT TOKENS ── */
+
+/* Nav */
+.nav-bg    { background-color: var(--color-deep-green); }
+.nav-text  { color: var(--color-white); }
+.nav-gold  { color: var(--color-gold); }
+
+/* Cards */
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.15s ease;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* Availability badges */
+.badge-available {
+  background: var(--color-available-bg);
+  color: var(--color-available-text);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.badge-limited {
+  background: var(--color-limited-bg);
+  color: var(--color-limited-text);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.badge-full {
+  background: var(--color-full-bg);
+  color: var(--color-full-text);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+}
+
+/* Buttons */
+.btn-primary {
+  background: var(--color-brand-green);
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-size: 18px;
+  letter-spacing: 0.1em;
+  padding: 10px 24px;
+  border-radius: var(--radius-sm);
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.btn-primary:hover {
+  background: var(--color-mid-green);
+}
+
+.btn-gold {
+  background: var(--color-gold);
+  color: var(--color-deep-green);
+  font-family: var(--font-display);
+  font-size: 18px;
+  letter-spacing: 0.1em;
+  padding: 10px 24px;
+  border-radius: var(--radius-sm);
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.btn-gold:hover {
+  background: var(--color-gold-light);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-brand-green);
+  font-family: var(--font-display);
+  font-size: 18px;
+  letter-spacing: 0.1em;
+  padding: 9px 23px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--color-brand-green);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-outline:hover {
+  background: var(--color-pale-green);
+}
+
+/* Filter pill — active state */
+.filter-pill-active {
+  background: var(--color-gold);
+  color: var(--color-deep-green);
+  font-weight: 700;
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+}
+
+.filter-pill-inactive {
+  background: var(--color-gray-100);
+  color: var(--color-slate);
+  font-weight: 500;
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-gray-200);
+}
+
+/* Dividers */
+.divider {
+  border: none;
+  border-top: 1px solid var(--color-border);
+}
+
+.divider-strong {
+  border: none;
+  border-top: 1px solid var(--color-border-strong);
+}
+
+/* Stale data warning */
+.stale-warning {
+  background: var(--color-limited-bg);
+  color: var(--color-gold-dark);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(203, 161, 53, 0.25);
+}
+
+/* ── TAILWIND CUSTOM UTILITIES ── */
 @layer utilities {
-  .text-balance {
-    text-wrap: balance;
+  .text-brand-green   { color: var(--color-brand-green); }
+  .text-deep-green    { color: var(--color-deep-green); }
+  .text-gold          { color: var(--color-gold); }
+  .text-gold-dark     { color: var(--color-gold-dark); }
+  .text-muted         { color: var(--color-text-muted); }
+
+  .bg-brand-green     { background-color: var(--color-brand-green); }
+  .bg-deep-green      { background-color: var(--color-deep-green); }
+  .bg-cream           { background-color: var(--color-cream); }
+  .bg-pale-green      { background-color: var(--color-pale-green); }
+  .bg-gold            { background-color: var(--color-gold); }
+
+  .border-brand       { border-color: var(--color-border); }
+  .border-brand-strong { border-color: var(--color-border-strong); }
+}
+
+/* ── SCROLLBAR (Webkit) ── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-gray-100);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gray-400);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-slate-light);
+}
+
+/* ── MOBILE TOUCH ── */
+@media (max-width: 768px) {
+  /* Ensure all interactive elements meet 44px touch target */
+  button, a, [role="button"] {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
+
+  /* Tee time font slightly smaller on mobile */
+  .text-tee-time {
+    font-size: 32px;
+  }
+}
+
+/* ── SKELETON LOADING ── */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-gray-100) 25%,
+    var(--color-gray-200) 50%,
+    var(--color-gray-100) 75%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.4s ease infinite;
+  border-radius: var(--radius-md);
+}
+
+@keyframes skeleton-shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
 }

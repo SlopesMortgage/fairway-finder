@@ -1,0 +1,551 @@
+[
+  {
+    "name": "Thanksgiving Point Golf Club",
+    "city": "Lehi",
+    "county": "utah_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "19645",
+      "scheduleId": "2034"
+    },
+    "status": "live-ready",
+    "notes": "prototype-verified",
+    "id": "thanksgiving-point-golf-club"
+  },
+  {
+    "name": "Sleepy Ridge Golf Course",
+    "city": "Orem",
+    "county": "utah_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "19396",
+      "scheduleId": "1726"
+    },
+    "status": "live-ready",
+    "notes": "prototype-verified",
+    "id": "sleepy-ridge-golf-course"
+  },
+  {
+    "name": "The Oaks at Spanish Fork",
+    "city": "Spanish Fork",
+    "county": "utah_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "21698",
+      "scheduleId": "8633"
+    },
+    "status": "live-ready",
+    "notes": "prototype-verified; seed mislabeled GolfNow",
+    "id": "the-oaks-at-spanish-fork"
+  },
+  {
+    "name": "Gladstan Golf Course",
+    "city": "Payson",
+    "county": "utah_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "18922",
+      "scheduleId": "636"
+    },
+    "status": "live-ready",
+    "notes": "prototype-verified; seed mislabeled GolfNow",
+    "id": "gladstan-golf-course"
+  },
+  {
+    "name": "Cedar Hills Golf Club",
+    "city": "Cedar Hills",
+    "county": "utah_county",
+    "platform": "membersports",
+    "ids": {
+      "clubId": "15381",
+      "courseId": "18891"
+    },
+    "status": "needs-capture",
+    "notes": "confirm app API",
+    "id": "cedar-hills-golf-club"
+  },
+  {
+    "name": "Fox Hollow Golf Club",
+    "city": "American Fork",
+    "county": "utah_county",
+    "platform": "membersports",
+    "ids": {
+      "clubId": "15396",
+      "courseId": "18907"
+    },
+    "status": "needs-capture",
+    "notes": "confirm app API",
+    "id": "fox-hollow-golf-club"
+  },
+  {
+    "name": "Hobble Creek Golf Course",
+    "city": "Springville",
+    "county": "utah_county",
+    "platform": "membersports",
+    "ids": {
+      "clubId": "15404",
+      "courseId": "18918"
+    },
+    "status": "needs-capture",
+    "notes": "confirm app API",
+    "id": "hobble-creek-golf-course"
+  },
+  {
+    "name": "Talons Cove Golf Course",
+    "city": "Saratoga Springs",
+    "county": "utah_county",
+    "platform": "membersports",
+    "ids": {
+      "clubId": "15455",
+      "courseId": "18982"
+    },
+    "status": "needs-capture",
+    "notes": "confirm app API",
+    "id": "talons-cove-golf-course"
+  },
+  {
+    "name": "East Bay Golf Course",
+    "city": "Provo",
+    "county": "utah_county",
+    "platform": "chronogolf",
+    "ids": {
+      "slug": "the-reserves-at-east-bay"
+    },
+    "status": "needs-worker",
+    "notes": "get UUID",
+    "id": "east-bay-golf-course"
+  },
+  {
+    "name": "Provo Golf Course",
+    "city": "Provo",
+    "county": "utah_county",
+    "platform": "chronogolf",
+    "ids": {},
+    "status": "verify",
+    "notes": "may duplicate East Bay",
+    "id": "provo-golf-course"
+  },
+  {
+    "name": "The Ranches Golf Club",
+    "city": "Eagle Mountain",
+    "county": "utah_county",
+    "platform": "tenfore",
+    "ids": {
+      "slug": "theranches"
+    },
+    "status": "needs-capture",
+    "notes": "fox.tenfore.golf",
+    "id": "the-ranches-golf-club"
+  },
+  {
+    "name": "Bonneville Golf Course",
+    "city": "Salt Lake City",
+    "county": "salt_lake_county",
+    "platform": "chronogolf",
+    "ids": {
+      "system": "slcgolf"
+    },
+    "status": "needs-worker",
+    "notes": "SLC Chronogolf; get UUID",
+    "id": "bonneville-golf-course"
+  },
+  {
+    "name": "Mountain Dell Golf Course",
+    "city": "Salt Lake City",
+    "county": "salt_lake_county",
+    "platform": "chronogolf",
+    "ids": {
+      "system": "slcgolf"
+    },
+    "status": "needs-worker",
+    "notes": "36 holes; get UUID(s)",
+    "id": "mountain-dell-golf-course"
+  },
+  {
+    "name": "Nibley Park Golf Course",
+    "city": "Salt Lake City",
+    "county": "salt_lake_county",
+    "platform": "chronogolf",
+    "ids": {
+      "system": "slcgolf"
+    },
+    "status": "needs-worker",
+    "notes": "get UUID",
+    "id": "nibley-park-golf-course"
+  },
+  {
+    "name": "Rose Park Golf Course",
+    "city": "Salt Lake City",
+    "county": "salt_lake_county",
+    "platform": "chronogolf",
+    "ids": {
+      "system": "slcgolf"
+    },
+    "status": "needs-worker",
+    "notes": "get UUID",
+    "id": "rose-park-golf-course"
+  },
+  {
+    "name": "Glendale Golf Course",
+    "city": "Salt Lake City",
+    "county": "salt_lake_county",
+    "platform": "chronogolf",
+    "ids": {
+      "system": "slcgolf"
+    },
+    "status": "needs-worker",
+    "notes": "get UUID",
+    "id": "glendale-golf-course"
+  },
+  {
+    "name": "Mick Riley Golf Course",
+    "city": "Murray",
+    "county": "salt_lake_county",
+    "platform": "chronogolf",
+    "ids": {
+      "system": "slco"
+    },
+    "status": "needs-worker",
+    "notes": "SL County Chronogolf; get UUID",
+    "id": "mick-riley-golf-course"
+  },
+  {
+    "name": "Meadowbrook Golf Course",
+    "city": "Taylorsville",
+    "county": "salt_lake_county",
+    "platform": "chronogolf",
+    "ids": {
+      "system": "slco"
+    },
+    "status": "needs-worker",
+    "notes": "get UUID",
+    "id": "meadowbrook-golf-course"
+  },
+  {
+    "name": "Old Mill Golf Course",
+    "city": "Sandy",
+    "county": "salt_lake_county",
+    "platform": "chronogolf",
+    "ids": {
+      "system": "slco"
+    },
+    "status": "needs-worker",
+    "notes": "get UUID",
+    "id": "old-mill-golf-course"
+  },
+  {
+    "name": "Riverbend Golf Course",
+    "city": "Sandy",
+    "county": "salt_lake_county",
+    "platform": "chronogolf",
+    "ids": {
+      "uuid": "a10735ef-5ac1-4ad1-b5e8-8721c344a1ac",
+      "slug": "riverbend-slco"
+    },
+    "status": "needs-worker",
+    "notes": "prototype UUID; needs got-scraping",
+    "id": "riverbend-golf-course"
+  },
+  {
+    "name": "Murray Parkway Golf Course",
+    "city": "Murray",
+    "county": "salt_lake_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "6263",
+      "scheduleId": "244",
+      "bookingClass": "none"
+    },
+    "status": "live-ready",
+    "notes": "booking_class:false on foreUP page — omit param",
+    "id": "murray-parkway-golf-course"
+  },
+  {
+    "name": "West Ridge Golf Course",
+    "city": "West Valley City",
+    "county": "salt_lake_county",
+    "platform": "foreup",
+    "ids": {},
+    "status": "needs-ids",
+    "notes": "The Ridge; need IDs",
+    "id": "west-ridge-golf-course"
+  },
+  {
+    "name": "Stonebridge Golf Club",
+    "city": "West Jordan",
+    "county": "salt_lake_county",
+    "platform": "foreup",
+    "ids": {},
+    "status": "needs-ids",
+    "notes": "need IDs",
+    "id": "stonebridge-golf-club"
+  },
+  {
+    "name": "Eaglewood Golf Course",
+    "city": "North Salt Lake",
+    "county": "salt_lake_county",
+    "platform": "membersports",
+    "ids": {
+      "clubId": "15391",
+      "courseId": "18901"
+    },
+    "status": "needs-capture",
+    "notes": "confirm app API",
+    "id": "eaglewood-golf-course"
+  },
+  {
+    "name": "Glenmoor Golf Course",
+    "city": "South Jordan",
+    "county": "salt_lake_county",
+    "platform": "cps",
+    "ids": {
+      "slug": "glenmoor"
+    },
+    "status": "needs-capture",
+    "notes": "glenmoor.cps.golf/onlineresweb",
+    "id": "glenmoor-golf-course"
+  },
+  {
+    "name": "Birch Creek Golf Course",
+    "city": "Riverton",
+    "county": "salt_lake_county",
+    "platform": "unknown",
+    "ids": {},
+    "status": "verify",
+    "notes": "possible seed error; confirm engine",
+    "id": "birch-creek-golf-course"
+  },
+  {
+    "name": "Soldier Hollow Golf Course",
+    "city": "Midway",
+    "county": "salt_lake_county",
+    "platform": "teeitup",
+    "ids": {},
+    "status": "verify",
+    "notes": "Midway=Wasatch Co (misfiled); teeitup.golf",
+    "id": "soldier-hollow-golf-course"
+  },
+  {
+    "name": "Bountiful Ridge Golf Club",
+    "city": "Bountiful",
+    "county": "davis_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "18950"
+    },
+    "status": "needs-ids",
+    "notes": "need scheduleId/class",
+    "id": "bountiful-ridge-golf-club"
+  },
+  {
+    "name": "Davis Park Golf Course",
+    "city": "Fruit Heights",
+    "county": "davis_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "19500",
+      "scheduleId": "1757"
+    },
+    "status": "needs-ids",
+    "notes": "need bookingClass",
+    "id": "davis-park-golf-course"
+  },
+  {
+    "name": "Glen Eagle Golf Course",
+    "city": "Syracuse",
+    "county": "davis_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "20940",
+      "scheduleId": "6276"
+    },
+    "status": "needs-ids",
+    "notes": "need bookingClass",
+    "id": "glen-eagle-golf-course"
+  },
+  {
+    "name": "Lakeside Golf Course",
+    "city": "West Bountiful",
+    "county": "davis_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "20040"
+    },
+    "status": "needs-ids",
+    "notes": "need scheduleId/class",
+    "id": "lakeside-golf-course"
+  },
+  {
+    "name": "Sun Hills Golf Course",
+    "city": "Layton",
+    "county": "davis_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "18895",
+      "scheduleId": "578",
+      "bookingClass": "none"
+    },
+    "status": "live-ready",
+    "notes": "booking_class:false on foreUP page — omit param",
+    "id": "sun-hills-golf-course"
+  },
+  {
+    "name": "Schneiter's Bluff Golf Course",
+    "city": "West Point",
+    "county": "davis_county",
+    "platform": "teerunner",
+    "ids": {},
+    "status": "needs-capture",
+    "notes": "trwidget.web.app",
+    "id": "schneiter-s-bluff-golf-course"
+  },
+  {
+    "name": "Schneiter's Riverside Golf Course",
+    "city": "West Point",
+    "county": "davis_county",
+    "platform": "teerunner",
+    "ids": {},
+    "status": "needs-capture",
+    "notes": "trwidget.web.app; 2nd course id",
+    "id": "schneiter-s-riverside-golf-course"
+  },
+  {
+    "name": "Valley View Golf Course",
+    "city": "Layton",
+    "county": "davis_county",
+    "platform": "chronogolf",
+    "ids": {},
+    "status": "verify",
+    "notes": "marketplace listing only; confirm",
+    "id": "valley-view-golf-course"
+  },
+  {
+    "name": "Dixie Red Hills Golf Course",
+    "city": "St. George",
+    "county": "washington_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "19241"
+    },
+    "status": "needs-ids",
+    "notes": "St George City; need scheduleId/class",
+    "id": "dixie-red-hills-golf-course"
+  },
+  {
+    "name": "St. George Golf Club",
+    "city": "St. George",
+    "county": "washington_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "19242"
+    },
+    "status": "needs-ids",
+    "notes": "need scheduleId/class",
+    "id": "st-george-golf-club"
+  },
+  {
+    "name": "Sunbrook Golf Club",
+    "city": "St. George",
+    "county": "washington_county",
+    "platform": "foreup",
+    "ids": {},
+    "status": "verify",
+    "notes": "St George City; verify (poss. Trutee migration)",
+    "id": "sunbrook-golf-club"
+  },
+  {
+    "name": "Southgate Golf Club",
+    "city": "St. George",
+    "county": "washington_county",
+    "platform": "foreup",
+    "ids": {},
+    "status": "verify",
+    "notes": "St George City; verify (poss. Trutee migration)",
+    "id": "southgate-golf-club"
+  },
+  {
+    "name": "Sky Mountain Golf Course",
+    "city": "Hurricane",
+    "county": "washington_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "22750"
+    },
+    "status": "needs-ids",
+    "notes": "need scheduleId/class",
+    "id": "sky-mountain-golf-course"
+  },
+  {
+    "name": "Sand Hollow Resort",
+    "city": "Hurricane",
+    "county": "washington_county",
+    "platform": "chronogolf",
+    "ids": {
+      "clubId": "14225"
+    },
+    "status": "needs-worker",
+    "notes": "get UUID from clubId 14225",
+    "id": "sand-hollow-resort"
+  },
+  {
+    "name": "The Ledges Golf Club",
+    "city": "St. George",
+    "county": "washington_county",
+    "platform": "chronogolf",
+    "ids": {
+      "clubId": "14257"
+    },
+    "status": "needs-worker",
+    "notes": "get UUID from clubId 14257",
+    "id": "the-ledges-golf-club"
+  },
+  {
+    "name": "Falcon Ridge Golf Course",
+    "city": "St. George",
+    "county": "washington_county",
+    "platform": "chronogolf",
+    "ids": {},
+    "status": "verify",
+    "notes": "Lightspeed portal; course in Mesquite NV",
+    "id": "falcon-ridge-golf-course"
+  },
+  {
+    "name": "Coral Canyon Golf Course",
+    "city": "Washington",
+    "county": "washington_county",
+    "platform": "tenfore",
+    "ids": {
+      "slug": "coralcanyon"
+    },
+    "status": "needs-capture",
+    "notes": "fox.tenfore.golf",
+    "id": "coral-canyon-golf-course"
+  },
+  {
+    "name": "Sun River Golf Course",
+    "city": "St. George",
+    "county": "washington_county",
+    "platform": "membersports",
+    "ids": {
+      "clubId": "15452",
+      "courseId": "18977"
+    },
+    "status": "needs-capture",
+    "notes": "confirm app API",
+    "id": "sun-river-golf-course"
+  },
+  {
+    "name": "Timpanogos Golf Club",
+    "city": "Provo",
+    "county": "utah_county",
+    "platform": "foreup",
+    "ids": {
+      "courseId": "6279",
+      "scheduleId": "49",
+      "bookingClass": "14927"
+    },
+    "status": "live-ready",
+    "notes": "renamed course; wired 2026-06-18",
+    "id": "timpanogos"
+  }
+]
